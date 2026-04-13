@@ -15,7 +15,7 @@ dependencies = [
     "sentencepiece>=0.2.0",
     "torch>=2.6.0",
     "transformers>=4.51.3",
-    "wandb>=0.19.9",
+    "wandb>=0.26.0",
 ]
 
 [tool.pytest.ini_options]
